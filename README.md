@@ -2,7 +2,7 @@
 
 # Hey, I'm Amir 👋
 
-**Technical Program Manager II @ Microsoft** · Edge Security & Specialized Clouds
+**PM @ Microsoft** · Edge Security & Specialized Clouds
 
 <p align="center">
 <a href="https://linkedin.com/in/amir-bredy-193094185/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
