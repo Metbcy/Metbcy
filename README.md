@@ -25,7 +25,7 @@ I'm a TPM II at Microsoft, driving end-to-end delivery of edge security features
 🔒 &nbsp; Securing edge infrastructure at scale<br>
 🤖 &nbsp; Tinkering with new projects :)<br>
 💬 &nbsp; Ask me about **Product Management, Security, Cloud, AI**<br>
-📫 &nbsp; Reach me at [amirbredy1@gmail.com](mailto:amirbredy1@gmail.com) or on [LinkedIn](https://linkedin.com/in/amirbredy)<br>
+📫 &nbsp; Reach me at [amir@bredy.dev](mailto:amir@bredy.dev) or on [LinkedIn](https://linkedin.com/in/amir-bredy-193094185)<br>
 🎮 &nbsp; When free I'm tinkering, gaming, traveling, and reading about finance<br>
 
 ---
